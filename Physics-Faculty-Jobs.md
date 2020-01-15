@@ -1,0 +1,1 @@
+If you are a physics faculty and want looking for a job change and want a good salary package. Then you can visit our educational job portal. Here you can upload your resume. You will get notifications of all vacancies related to [Physics Faculty Jobs](https://www.fpsjob.com/jobs/iit-medical-coaching-jobs/physics-faculty).
